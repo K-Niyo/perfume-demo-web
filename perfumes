@@ -1,0 +1,300 @@
+<!DOCTYPE html><html>
+<hread>   
+        <title>perfume-demo.comm</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        
+        <style>
+            html{
+                scroll-behavior: smooth;
+            }
+
+
+
+
+
+
+            body{
+                background-image: none;
+                background-color: cornsilk;
+            }
+
+
+            .img-container1, .img-container2, .img-container3{
+                display: flex;
+                width: 100%;
+                height: auto ;
+            }
+
+            .img-container4, .img-container5, .img-container6{
+                display: flex;
+                width: 100%;
+                height: auto ;
+            }
+
+
+            .img1, .img2, .img3, .img4, .img5, .img6, .img7, .img8{
+                border: none;
+                object-fit: fill;
+                margin-left: 15px;
+                margin-right: 15px;
+                margin-top: 70px;
+                align-items: center;
+                width: 300px;
+                border-radius: 30px;
+                cursor: pointer;
+                
+                animation-fill-mode: forwards;
+                
+
+            }
+
+            .img9, .img10, .img11, .img12{
+                border: none;
+                object-fit: fill;
+                margin-left: 15px;
+                margin-right: 15px;
+                margin-top: 70px;
+                align-items: center;
+                width: 300px;
+                border-radius: 30px;
+                cursor: pointer;
+            }
+
+
+             .img13, .img14, .img15, .img16{
+                border: none;
+                object-fit: fill;
+                margin-left: 15px;
+                margin-right: 15px;
+                margin-top: 70px;
+                align-items: center;
+                width: 300px;
+                border-radius: 30px;
+                cursor: pointer;
+            }
+
+
+
+            .img17, .img18, .img19, .img20{
+                border: none;
+                object-fit: fill;
+                margin-left: 15px;
+                margin-right: 15px;
+                margin-top: 70px;
+                align-items: center;
+                width: 300px;
+                border-radius: 30px;
+                cursor: pointer;
+            }
+
+
+           .img21, .img22, .img23, .img24{
+                border: none;
+                object-fit: fill;
+                margin-left: 15px;
+                margin-right: 15px;
+                margin-top: 70px;
+                align-items: center;
+                width: 300px;
+                border-radius: 30px;
+                cursor: pointer;
+            }
+
+
+
+
+
+
+
+            body{
+                margin: o;
+                padding: 0;
+
+            }
+            
+
+            
+             
+           
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;          
+  background-color: #222;
+  padding-top: 15px;       
+  padding-bottom: 15px;
+  color: white;
+  position: sticky;
+  top: 0;
+  margin-bottom: 20px;
+}
+
+/* Middle Search Box Styling */
+.search-container {
+  display: flex;
+  flex-grow: 0.4;    }            
+
+.search-container input {
+  width: 100%;
+  padding: 15px 15px;
+  border: none;
+  border-radius: 20px 0 0 20px; 
+  outline: none;
+}
+
+.search-container button {
+  padding: 20px 20px;
+  background-color: #ffcc00;
+  border: none;
+  border-radius: 0 20px 20px 0; 
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Right Side Links */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links a {
+    flex-direction: row;
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffcc00;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+              
+            
+              
+
+
+
+
+
+
+        </style>
+    
+    
+      </hread>
+
+    <body>
+        <nav class="navbar">
+  <!-- 1. Logo -->
+  <div class="logo">perfume-demo</div>
+
+
+  <!-- 2. Search Box (Middle) -->
+  <form class="search-container">
+    <input type="search" placeholder="Search products..." aria-label="Search">
+    <button type="submit">Search</button>
+  </form>
+
+  <!-- 3. Links (Right) -->
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+        
+
+
+
+
+
+        <section id="home"></section>
+        <section id="about"></section>
+        <section id="contact"></section>
+        <section id="login"></section>
+
+
+
+        <div class="img-container1">
+           
+        
+            <img class="img1"  src="img-folder/pexels-annetnavi-4110341.jpg">
+            <img class="img2" src="img-folder/pexels-cerenvisuals-35488878.jpg" >
+            <img class="img3" src="img-folder/pexels-fashionneedles-32630382.jpg" >
+            <img class="img4" src="img-folder/pexels-high-rollick-studio-553091901-36834222.jpg">
+    
+           </div>
+
+
+        <div class="img-container2">
+
+           <img class="img5" src="img-folder/pexels-high-rollick-studio-553091901-36834222.jpg">
+            <img class="img6" src="img-folder/pexels-karola-g-4735908.jpg">
+            <img class="img7" src="img-folder/pexels-mir-fialkova-2156588206-35825554.jpg">
+            <img class="img8" src="img-folder/pexels-rendy-ramdani-3031741-12146871.jpg">
+
+
+        </div>
+
+
+        <div class="img-container3">
+
+
+            <img class="img9"  src="img-folder/pexels-suhashanjar-36779953.jpg"> 
+            <img class="img10" src="img-folder/pexels-tati-lebedenko-509097644-17461550.jpg" >
+            <img class="img11" src="img-folder/pexels-yousefsammm-36569348.jpg" >
+            <img class="img12" src="img-folder/pexels-laurachouette-21546975.jpg" >
+
+       </div>
+
+
+         <div class="img-container4">
+
+            <img class="img13" src="img-folder/pexels-zba-banner-2156097684-34036480.jpg">
+            <img class="img14" src="img-folder/pexels-yousefsammm-36569348.jpg">
+            <img class="img15" src="img-folder/pexels-usbofphotography-12828871.jpg">
+            <img class="img16" src="img-folder/pexels-high-rollick-studio-553091901-36834222.jpg">
+
+         </div>
+
+
+
+        <div class="img-container5">
+
+            <img class="img17" src="img-folder/pexels-fashionneedles-32645089.jpg">
+            <img class="img18" src="img-folder/pexels-fashionneedles-32630382.jpg">
+            <img class="img19" src="img-folder/pexels-christopher-welsch-leveroni-2150186467-31771395.jpg">
+            <img class="img20" src="img-folder/pexels-omale03-33295344.jpg">
+
+
+        </div>
+
+
+          <div class="img-container6">
+
+        <img class="img21" src="img-folder/pexels-nudethephotographer-28720745.jpg">
+        <img class="img22" src="img-folder/pexels-mir-fialkova-2156588206-35825554.jpg">
+        <img class="img23" src="img-folder/pexels-laurachouette-21546975.jpg">
+        <img class="img24" src="img-folder/pexels-karola-g-4735908.jpg">
+
+          </div>
+
+
+        </div>
+
+
+
+    </body>
+</html>
+
